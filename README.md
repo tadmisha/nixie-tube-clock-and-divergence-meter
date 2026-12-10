@@ -6,7 +6,9 @@ A nixie tube clock and Divergence Meter, inspired by *Steins;Gate*. It's hand-so
 
 **Status:** the breadboard version works: a microcontroller drives a tube through a shift register and a K155ID1 decoder. The soldered version is a work in progress: 4 of 8 tubes so far.
 
-**Video (build log):** [YouTube link]
+**Video (build log):** [watch on YouTube](https://youtu.be/82FJ1rPv3Bk)
+
+[![Build log video](https://img.youtube.com/vi/82FJ1rPv3Bk/hqdefault.jpg)](https://youtu.be/82FJ1rPv3Bk)
 
 > **Note:** this README and the build-log video were mainly AI-generated from my own existing material (notes, photos, videos and explanations), then reviewed and edited by me: corrected the technical details, the parts list and the build order, and chose and cropped the photos and clips.
 
